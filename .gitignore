@@ -5,3 +5,49 @@ out/
 next-env.d.ts
 
 .vercel
+
+# --- added for pre-Linux backup ---
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.next/
+.turbo/
+.cache/
+.parcel-cache/
+.gradle/
+.angular/
+.vite/
+.yarn/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.nyc_output/
+coverage/
+bower_components/
+.DS_Store
+
+# secrets - copied to the USB stick instead, never pushed
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+client_secret_*.json
+service-account*.json
+credentials.json
+
+# transient agent worktrees
+.claude/worktrees/
+
+# oversized artifacts GitHub rejects (>100MB)
+build/app/intermediates/
+harvest/shapes.json
+*.so
+# --- end ---
